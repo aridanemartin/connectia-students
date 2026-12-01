@@ -165,19 +165,9 @@ la versión "de bolsillo" para copiar el patrón rápido.
 
 ## EJERCICIO: Tu propio mapa de recursos y rutas OpenAPI
 
-Intenta hacer ahora lo mismo pero con el backend que estás construyendo: los cinco
-endpoints de la tabla "Los endpoints de tu backend..." que te muestro a continuación: 
+Intenta hacer ahora la misma tabla pero con el backend que estás construyendo. Utiliza para ello cualquier editor de texto.
 
-
-| Caso de uso | Recurso | Método | Ruta | Qué hace |
-|---|---|---|---|---|
-| Formular una pregunta | Question | `POST` | `/api/v1/questions` | Recibe una pregunta y devuelve una respuesta simulada con citas fijas (mock determinista; no hay IA real todavía). |
-| Listar documentos | Document | `GET` | `/api/v1/admin/documents` | Devuelve una página de metadatos de documentos (`page`, `limit`), sin ficheros ni contenido. |
-| Crear metadatos de un documento | Document | `POST` | `/api/v1/admin/documents` | Crea un documento **solo en memoria**: sin subida de fichero, sin versiones (eso llega en topics posteriores). |
-| Consultar un documento | Document | `GET` | `/api/v1/admin/documents/{documentId}` | Devuelve un documento por su id, o `404` si el id es válido pero no existe. |
-| Actualizar metadatos | Document | `PATCH` | `/api/v1/admin/documents/{documentId}` | Actualiza solo los campos enviados en el body; un body vacío no es una petición válida. |
-
-Crea tu propio documento OpenAPI con la misma estructura que el ejemplo de libros, pero con tus cinco endpoints. De manera similar a la tabla de ejemplo anterior.
+Tras hacer la tabla, genera tu propio documento OpenAPI trasladando a él la información, utilizando la misma estructura que el ejemplo de libros, pero con tus cinco endpoints. 
 
 > **Dónde**: en la raíz del **repositorio de tu backend**, como
 > `openapi.yaml` (junto a `package.json`). Puedes partir de la
