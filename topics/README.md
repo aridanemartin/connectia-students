@@ -11,3 +11,4 @@ se añadirán a medida que avance el curso.
 | 04 | Rutas y verbos HTTP | [topic-04-UT4-express-routes](./topic-04-UT4-express-routes/) |
 | 05 | Arquitectura de Express y middleware | [topic-05-UT4-express-architecture-middleware](./topic-05-UT4-express-architecture-middleware/) |
 | 06 | Diseño de API REST y OpenAPI | [topic-06-UT8-rest-openapi](./topic-06-UT8-rest-openapi/) |
+| 07 | Esquemas y validación con zod | [topic-07-UT8-zod-schemas](./topic-07-UT8-zod-schemas/) |
