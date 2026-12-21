@@ -20,6 +20,11 @@ export function createApp(): Application {
   app.use(logger);
   app.use(express.json());
 
+  app.use((req, _res, next) => {
+    console.log('[3] JSON procesado', req.requestId, req.body);
+    next();
+  });
+
   app.use('/health', healthRouter);
   app.use('/api/v1/articles', articlesRouter);
 

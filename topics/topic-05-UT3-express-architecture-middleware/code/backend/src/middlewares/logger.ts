@@ -1,6 +1,8 @@
 import type { Request, Response, NextFunction } from 'express';
 
 export function logger(req: Request, res: Response, next: NextFunction): void {
+  console.log('[2] logger: entrada', req.requestId);
+
   const start = performance.now(); // Empieza a medir lo que tarda la petición
 
   res.on('finish', () => {

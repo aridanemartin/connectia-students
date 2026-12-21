@@ -23,9 +23,9 @@ las tres capas arquitectónicas.
 
 ## Apuntes: por qué tres capas y qué hace cada una
 
-El código del Topic 04 mezcla tres responsabilidades en un solo fichero:
-define rutas, gestiona `req`/`res` y guarda datos en un array. Las separa
-en **tres capas** que solo se comunican en un sentido:
+El código del Topic 04 reúne en un mismo fichero tres responsabilidades: definir las rutas, gestionar las peticiones y respuestas HTTP y realizar las operaciones sobre los datos almacenados en un array. En esta actividad reorganizaremos ese código en tres capas: **rutas, controladores y servicios**. Las rutas delegan la atención de cada petición en un controlador, y el controlador llama al servicio para realizar la operación necesaria. El servicio devuelve el resultado al controlador, que construye la respuesta HTTP.
+
+Las flechas del diagrama indican quién llama a quién: **rutas → controladores → servicios**. El servicio devuelve el resultado al controlador y este envía la respuesta HTTP al cliente.
 
 ```
 routes/  ──►  controllers/  ──►  services/

@@ -31,6 +31,8 @@ export function getById(req: Request, res: Response, next: NextFunction): void {
 }
 
 export function create(req: Request, res: Response, next: NextFunction): void {
+  console.log('[4] articlesController.create', req.requestId);
+
   try {
     const { title, description } = req.body;
     if (!title || typeof title !== 'string') {
@@ -40,6 +42,9 @@ export function create(req: Request, res: Response, next: NextFunction): void {
       title.trim(),
       typeof description === 'string' ? description.trim() : '',
     );
+
+    console.log('[5] Respuesta preparada: 201', req.requestId, { data: article });
+    
     res.status(201).json({ data: article });
   } catch (err) {
     next(err);

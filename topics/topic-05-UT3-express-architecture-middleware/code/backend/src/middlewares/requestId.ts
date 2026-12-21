@@ -12,5 +12,6 @@ declare global {
 
 export function requestId(req: Request, _res: Response, next: NextFunction): void {
   req.requestId = randomUUID();
+  console.log('[1] requestId', req.requestId);
   next();
 }
