@@ -28,7 +28,7 @@ src/
 ## Ejecutarlo
 
 ```bash
-cd topics/topic-04-UT4-express-routes/code/backend
+cd topics/topic-04-UT3-express-routes/code/backend
 cp .env.example .env
 npm install
 npm run dev

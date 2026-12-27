@@ -21,7 +21,7 @@ no cambia desde el Topic 05. Los artículos se guardan en memoria.
 ## Ejecutarlo
 
 ```bash
-cd topics/topic-07-UT8-zod-schemas/code/backend
+cd topics/topic-07-UT4-zod-schemas/code/backend
 cp .env.example .env
 npm install
 npm run dev

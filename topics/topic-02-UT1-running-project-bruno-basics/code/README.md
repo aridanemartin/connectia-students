@@ -3,7 +3,7 @@
 Este directorio contiene material **ya construido** por el profesorado.
 El alumnado lo ejecuta y lo prueba; no lo escribe. Construir una aplicación
 Node.js + TypeScript + Express propia empieza en la
-[Topic 03](../../topic-03-UT3-typescript-express-setup/).
+[Topic 03](../../topic-03-UT2-typescript-express-setup/).
 
 ## Estructura
 

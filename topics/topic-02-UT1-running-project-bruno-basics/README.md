@@ -35,7 +35,7 @@ Al finalizar este topic serás capaz de:
   demo) y a tu propio repositorio de equipo;
   equipo de 3–4 personas formado con roles asignados.
 - No se asume ningún conocimiento previo de TypeScript o Express: eso
-  empieza en la [Topic 03](../topic-03-UT3-typescript-express-setup/).
+  empieza en la [Topic 03](../topic-03-UT2-typescript-express-setup/).
   Este topic **ejecutáis** código ya escrito, no lo escribís.
 - La aplicación de escritorio [Bruno](https://www.usebruno.com/downloads)
   instalada (gratuita, sin cuenta obligatoria para uso local).

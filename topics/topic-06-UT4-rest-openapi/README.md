@@ -174,7 +174,7 @@ Todo contrato debe **validarse**: en este topic se usa
 ### 1. Preparar y verificar el proyecto
 
 ```bash
-cd topics/topic-06-UT8-rest-openapi/code/backend
+cd topics/topic-06-UT4-rest-openapi/code/backend
 cp .env.example .env
 npm install
 npm run typecheck

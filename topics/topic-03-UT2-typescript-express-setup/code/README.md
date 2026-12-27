@@ -13,7 +13,7 @@ pedagogical [README](../README.md).
 ## Run it locally
 
 ```bash
-cd topics/topic-03-UT3-typescript-express-setup/code/backend
+cd topics/topic-03-UT2-typescript-express-setup/code/backend
 npm install
 npm run dev
 ```
